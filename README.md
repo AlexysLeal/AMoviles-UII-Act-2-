@@ -22,8 +22,13 @@ Elementos de la Lista: Genera 6 tarjetas con los siguientes temas: Películas, S
 
 Proporcióname el código completo listo para probar en DartPad."
 A new Flutter project.
+<img width="1229" height="799" alt="image" src="https://github.com/user-attachments/assets/8cd25576-4c9f-46f6-a3aa-86aa45f87749" />
+<img width="439" height="757" alt="image" src="https://github.com/user-attachments/assets/31e1c3eb-8637-4698-b631-813ce1829a4e" />
+
+
 
 ## Getting Started
+
 
 This project is a starting point for a Flutter application.
 
